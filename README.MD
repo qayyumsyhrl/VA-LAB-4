@@ -2,6 +2,7 @@
 
 **Name:** MUHAMMAD QAYYUM BIN MOHD SYAHRIL  
 **Student ID:** 52215226074
+**Class: L01-B02
 
 ## Scope & Ethical Boundaries
 This lab documents safe, non-intrusive active footprinting against `https://vulnbank.org/`, an intentionally vulnerable training web application. No exploitation, attacks, brute-forcing, credential abuse, or destructive testing were performed.
